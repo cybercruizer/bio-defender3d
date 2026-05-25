@@ -1,0 +1,6 @@
+{
+  "name": "Bio-Defenders 3D",
+  "description": "A dynamic 3D physical tower defense and base customization game built on Plants vs. Zombies mechanics. Place walls, turrets, and harvesters, dynamic pathfind zombies, and upgrade your base in real-time with responsive 3D visuals.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
